@@ -1,0 +1,16 @@
+@TCGLib.Back_HostAddress = http://localhost:5059
+
+GET {{TCGLib.Back_HostAddress}}/api/health
+Accept: application/json
+
+###
+
+GET {{TCGLib.Back_HostAddress}}/api/cards/search?query=counterspell
+Accept: application/json
+
+###
+
+GET {{TCGLib.Back_HostAddress}}/api/cards/4f616706-ec97-4923-bb1e-11a69fbaa1f8
+Accept: application/json
+
+###
